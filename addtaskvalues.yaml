@@ -1,0 +1,10 @@
+Name : addtask
+port: 8000
+imageName: todoacr01.azurecr.io/addtask:v1
+envName: CONNECTION_STRING
+envvalue: "Driver={ODBC Driver 17 for SQL Server};Server=tcp:todo-sqlserver-02.database.windows.net,1433;Database=todo-db-02;Uid=4dm1n157r470r;Pwd=4-v3ry-53cr37-p455w0rd;Encrypt=yes;TrustServerCertificate=no;Connection Timeout=30;"
+
+serviceport: 80
+targetport: 8000
+
+host: addtask.copcare.shop
